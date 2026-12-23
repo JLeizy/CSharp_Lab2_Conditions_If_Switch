@@ -1,0 +1,15 @@
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\bin\Debug\net10.0\Lab2_zadanie3.exe
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\bin\Debug\net10.0\Lab2_zadanie3.deps.json
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\bin\Debug\net10.0\Lab2_zadanie3.runtimeconfig.json
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\bin\Debug\net10.0\Lab2_zadanie3.dll
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\bin\Debug\net10.0\Lab2_zadanie3.pdb
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.AssemblyInfoInputs.cache
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.AssemblyInfo.cs
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.csproj.CoreCompileInputs.cache
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.dll
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\refint\Lab2_zadanie3.dll
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.pdb
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zadanie3.genruntimeconfig.cache
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\ref\Lab2_zadanie3.dll
+D:\Лабы КПиЯП\Лаб №02\Lab2_zadanie3\obj\Debug\net10.0\Lab2_zad.624E9811.Up2Date

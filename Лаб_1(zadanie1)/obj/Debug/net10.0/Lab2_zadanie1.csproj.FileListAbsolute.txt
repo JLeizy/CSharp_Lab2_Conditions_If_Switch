@@ -1,0 +1,15 @@
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\bin\Debug\net10.0\Lab2_zadanie1.exe
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\bin\Debug\net10.0\Lab2_zadanie1.deps.json
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\bin\Debug\net10.0\Lab2_zadanie1.runtimeconfig.json
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\bin\Debug\net10.0\Lab2_zadanie1.dll
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\bin\Debug\net10.0\Lab2_zadanie1.pdb
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.AssemblyInfoInputs.cache
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.AssemblyInfo.cs
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.csproj.CoreCompileInputs.cache
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.dll
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\refint\Lab2_zadanie1.dll
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.pdb
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zadanie1.genruntimeconfig.cache
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\ref\Lab2_zadanie1.dll
+D:\Лабы КПиЯП\Лаб №02\Лаб_1(zadanie1)\obj\Debug\net10.0\Lab2_zad.624E98D3.Up2Date

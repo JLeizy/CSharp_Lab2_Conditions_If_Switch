@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C9196C3-CCF0-49A8-AEA6-E26BCA5C3F34}|Lab2_zadanie2\\Lab2_zadanie2.1.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C9196C3-CCF0-49A8-AEA6-E26BCA5C3F34}|Lab2_zadanie2\\Lab2_zadanie2.1.csproj|solutionrelative:lab2_zadanie2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDF04A3-AA45-4ADC-88A5-E87BD5DF57DE}|Lab2_zadanie2.2\\Lab2_zadanie2.2.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie2.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDF04A3-AA45-4ADC-88A5-E87BD5DF57DE}|Lab2_zadanie2.2\\Lab2_zadanie2.2.csproj|solutionrelative:lab2_zadanie2.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21521-BA2F-4CD3-991E-8CF95D8CE6E2}|Lab2_zadanie2.3\\Lab2_zadanie2.3.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie2.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21521-BA2F-4CD3-991E-8CF95D8CE6E2}|Lab2_zadanie2.3\\Lab2_zadanie2.3.csproj|solutionrelative:lab2_zadanie2.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAEFE6B9-60FB-427C-8AC2-62CEF328C00D}|Lab2_zadanie2.4\\Lab2_zadanie2.4.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie2.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAEFE6B9-60FB-427C-8AC2-62CEF328C00D}|Lab2_zadanie2.4\\Lab2_zadanie2.4.csproj|solutionrelative:lab2_zadanie2.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD637E-6078-4FE1-96D6-66B7332A7350}|Lab2_zadanie2.5\\Lab2_zadanie2.5.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie2.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD637E-6078-4FE1-96D6-66B7332A7350}|Lab2_zadanie2.5\\Lab2_zadanie2.5.csproj|solutionrelative:lab2_zadanie2.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038D9574-AB30-45A6-9EE6-28EC16B17350}|Lab2_zadanie2.6\\Lab2_zadanie2.6.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie2.6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038D9574-AB30-45A6-9EE6-28EC16B17350}|Lab2_zadanie2.6\\Lab2_zadanie2.6.csproj|solutionrelative:lab2_zadanie2.6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1FEAF01-B539-4129-AE4E-FC0EBD587296}|Lab2_zadanie3\\Lab2_zadanie3.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\lab2_zadanie3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1FEAF01-B539-4129-AE4E-FC0EBD587296}|Lab2_zadanie3\\Lab2_zadanie3.csproj|solutionrelative:lab2_zadanie3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{620617D9-E7CE-69F1-3866-412F096AFC60}|\u041B\u0430\u0431_1(zadanie1)\\Lab2_zadanie1.csproj|d:\\\u043B\u0430\u0431\u044B \u043A\u043F\u0438\u044F\u043F\\lab\u211602\\\u043B\u0430\u0431_1(zadanie1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{620617D9-E7CE-69F1-3866-412F096AFC60}|\u041B\u0430\u0431_1(zadanie1)\\Lab2_zadanie1.csproj|solutionrelative:\u043B\u0430\u0431_1(zadanie1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie3\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie3\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie3\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:09:20.122Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.6\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie2.6\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.6\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie2.6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:09:14.343Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.5\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie2.5\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.5\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie2.5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:09:10.141Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.4\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie2.4\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.4\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie2.4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:08:52.185Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.3\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie2.3\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.3\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie2.3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:08:47.377Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.2\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie2.2\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2.2\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie2.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:08:43.746Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_zadanie2\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\Lab2_zadanie2\\Program.cs",
+              "RelativeToolTip": "Lab2_zadanie2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:08:40.979Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\\u041B\u0430\u0431_1(zadanie1)\\Program.cs",
+              "RelativeDocumentMoniker": "\u041B\u0430\u0431_1(zadanie1)\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u041A\u041F\u0438\u042F\u041F\\Lab\u211602\\\u041B\u0430\u0431_1(zadanie1)\\Program.cs",
+              "RelativeToolTip": "\u041B\u0430\u0431_1(zadanie1)\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T18:08:37.013Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
